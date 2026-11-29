@@ -1,7 +1,7 @@
 [project]
 
 name = "ccxw"
-version = "0.2.40"
+version = "0.2.41"
 description = "Ccxw - CryptoCurrency eXchange Websocket Library"
 authors = [
     {name = "Ricardo Marcelo Alvarez",email = "rmalvarezkai@gmail.com"}
@@ -9,7 +9,7 @@ authors = [
 readme = "README.md"
 license = "MIT"
 homepage = "https://github.com/rmalvarezkai/ccxw"
-requires-python = ">=3.13,<=3.14"
+requires-python = ">=3.13,<=3.16"
 
 dependencies = [
     "humanize>=4.15.0",
